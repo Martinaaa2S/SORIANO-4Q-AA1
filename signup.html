@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fur a Better Life - Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <img src="../images/mylogo.jpg" alt="Website Logo" class="logo">
+            <h1>🐾 Fur a Better Life</h1>
+        </div>
+
+        <div class="search-bar">
+            <span>Search 🔍</span>
+        </div>
+    </header>
+
+    <form id="signUp" onsubmit="return validateForm()">
+        <h1>SIGN UP</h1>
+
+        <!-- FULL NAME -->
+        <label>Full Name:</label><br>
+        <input type="text" id="fullName">
+        <span id="nameError"></span><br>
+
+        <!-- BIRTHDATE -->
+        <label>Birthdate:</label><br>
+        <input type="date" id="birthdate">
+        <span id="birthError"></span><br>
+
+        <!-- SEX -->
+        <p>Sex:</p>
+        <label><input type="radio" name="sex" value="Male"> Male</label>
+        <label><input type="radio" name="sex" value="Female"> Female</label>
+        <span id="sexError"></span><br>
+
+        <!-- EMAIL -->
+        <label>Email:</label><br>
+        <input type="email" id="email">
+        <span id="emailError"></span><br>
+
+        <!-- USERNAME -->
+        <label>Username:</label><br>
+        <input type="text" id="username">
+        <span id="userError"></span><br>
+
+        <!-- PASSWORD -->
+        <label>Password:</label><br>
+        <input type="password" id="password">
+        <span id="passError"></span><br>
+
+        <!-- CONFIRM PASSWORD -->
+        <label>Confirm Password:</label><br>
+        <input type="password" id="confirmPassword">
+        <span id="confirmError"></span><br>
+
+        <!-- DROPDOWN -->
+        <p>What pet do you like most?</p>
+        <select id="petChoice">
+            <option value="">-- choose --</option>
+            <option value="dog">Dog</option>
+            <option value="cat">Cat</option>
+            <option value="other">Other</option>
+        </select>
+        <span id="petError"></span><br>
+
+        <!-- CHECKBOX -->
+        <p>Why do you care about strays?</p>
+        <label><input type="checkbox" name="reason" value="love"> Love animals</label><br>
+        <label><input type="checkbox" name="reason" value="help"> Want to help</label><br>
+        <label><input type="checkbox" name="reason" value="adopt"> Planning to adopt</label>
+        <span id="reasonError"></span><br>
+
+        <!-- THIRD QUESTION -->
+        <p>Would you adopt a stray?</p>
+        <label><input type="radio" name="adopt" value="Yes"> Yes</label>
+        <label><input type="radio" name="adopt" value="No"> No</label>
+        <span id="adoptError"></span><br>
+
+        <input type="submit" value="Join us and help strays!">
+
+        <p><a href="#">Back to homepage</a></p>
+
+        <p id="successMsg"></p>
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
